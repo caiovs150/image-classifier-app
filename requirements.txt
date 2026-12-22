@@ -1,0 +1,4 @@
+# Зависимости Web-интерфейса (Streamlit). Именно этот файл читает Streamlit Community Cloud.
+# Зависимости API (FastAPI + модель) — в requirements-api.txt, для тестов — в requirements-dev.txt.
+streamlit>=1.40
+requests>=2.31
